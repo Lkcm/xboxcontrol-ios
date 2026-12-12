@@ -65,8 +65,8 @@ Any iOS 12 MFi-compatible game or emulator
 Requires [Theos](https://theos.dev/) with an iOS SDK (e.g., `iPhoneOS16.5.sdk` or `iPhoneOS14.5.sdk`) and `ldid`.
 
 ```sh
-git clone https://github.com/Lkcm/xboxcontrol.git
-cd xboxcontrol
+git clone https://github.com/Lkcm/xboxcontrol-ios.git
+cd xboxcontrol-ios
 make clean package FINALPACKAGE=1 DEBUG=0
 ```
 
@@ -81,7 +81,7 @@ The resulting `.deb` package is generated in `packages/`.
 ## Project Layout
 
 ```
-xboxcontrol/
+xboxcontrol-ios/
 ├── Makefile                    # Root Theos aggregate Makefile
 ├── control                     # Debian package metadata
 ├── daemon/
