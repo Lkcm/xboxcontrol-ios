@@ -1,0 +1,16 @@
+# Theos build artifacts
+.theos/
+packages/
+*.deb
+*.o
+*.d
+*.Td
+*.dSYM/
+obj/
+
+# macOS / Editor files
+.DS_Store
+*.swp
+*~
+.vscode/
+.idea/

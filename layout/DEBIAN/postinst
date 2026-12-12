@@ -1,0 +1,20 @@
+#!/bin/sh
+set -e
+
+# Clean up any legacy plist from earlier local builds
+if [ -f /Library/LaunchDaemons/com.local.xboxcontrol.plist ]; then
+    launchctl unload /Library/LaunchDaemons/com.local.xboxcontrol.plist 2>/dev/null || true
+fi
+
+chown root:wheel /Library/LaunchDaemons/com.lkcm.xboxcontrol.plist
+chmod 644 /Library/LaunchDaemons/com.lkcm.xboxcontrol.plist
+chmod 755 /usr/bin/xboxcontrold
+
+launchctl unload /Library/LaunchDaemons/com.lkcm.xboxcontrol.plist 2>/dev/null || true
+launchctl load -w /Library/LaunchDaemons/com.lkcm.xboxcontrol.plist || true
+
+if command -v uicache >/dev/null 2>&1; then
+    uicache -p /Applications/XboxControl.app 2>/dev/null || uicache || true
+fi
+
+exit 0

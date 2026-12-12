@@ -1,0 +1,11 @@
+Package: com.lkcm.xboxcontrol
+Name: XboxControl (iOS 12)
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Open-source virtual MFi Extended Gamepad bridge and Bluetooth pairing app for Xbox and third-party X-Input Bluetooth controllers on iOS 12.
+Maintainer: Lkcm
+Author: Lkcm
+Section: Utilities
+Depends: firmware (>= 12.0), firmware (<< 13.0)
+Conflicts: com.local.xboxcontrol
+Replaces: com.local.xboxcontrol
